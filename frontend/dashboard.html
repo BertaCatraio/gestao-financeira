@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Gestão Financeira</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-protegida="true">
+    <div class="dashboard">
+        <header class="cabecalho">
+            <div>
+                <h1>Gestão Financeira</h1>
+                <p id="boasVindas">Controle as suas finanças</p>
+            </div>
+            <button type="button" class="btn-sair" id="btnSair">Sair</button>
+        </header>
+
+        <section class="cards">
+            <div class="card saldo">
+                <h3>Saldo atual</h3>
+                <p id="saldoAtual">0 Kz</p>
+            </div>
+            <div class="card entrada">
+                <h3>Total de entradas</h3>
+                <p id="totalEntradas">0 Kz</p>
+            </div>
+            <div class="card despesa">
+                <h3>Total de despesas</h3>
+                <p id="totalDespesas">0 Kz</p>
+            </div>
+        </section>
+
+        <section class="menu">
+            <h2>Últimos 6 meses</h2>
+            <div id="graficoMensal"></div>
+        </section>
+
+        <section class="menu">
+            <h2>As minhas metas</h2>
+            <div id="metasResumo"></div>
+            <div class="menu-botoes">
+                <button type="button" data-destino="metas.html">Gerir metas</button>
+            </div>
+        </section>
+
+        <section class="menu">
+            <h2>Registar movimentos</h2>
+            <div class="menu-botoes">
+                <button type="button" data-destino="entradas.html">Registar entrada</button>
+                <button type="button" data-destino="despesas.html">Registar despesa</button>
+            </div>
+        </section>
+
+        <section class="menu">
+            <h2>Histórico financeiro</h2>
+            <div class="menu-botoes">
+                <button type="button" data-destino="historico.html#entradas">Ver entradas</button>
+                <button type="button" data-destino="historico.html#despesas">Ver despesas</button>
+            </div>
+        </section>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico financeiro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-protegida="true">
+    <div class="dashboard">
+        <header class="cabecalho">
+            <div>
+                <h1>Histórico financeiro</h1>
+                <p>Consulte os seus movimentos.</p>
+            </div>
+        </header>
+
+        <section class="menu">
+            <div class="filtros">
+                <div>
+                    <label for="filtroMes">Filtrar por mês</label>
+                    <input type="month" id="filtroMes">
+                </div>
+                <button type="button" class="btn-secundario" id="limparFiltro">Mostrar tudo</button>
+            </div>
+        </section>
+
+        <section class="menu" id="entradas">
+            <h2>Entradas</h2>
+            <div id="listaEntradas"></div>
+            <p class="total" id="totalListaEntradas"></p>
+        </section>
+
+        <section class="menu" id="despesas">
+            <h2>Despesas</h2>
+            <div id="listaDespesas"></div>
+            <p class="total" id="totalListaDespesas"></p>
+        </section>
+
+        <section class="menu">
+            <button type="button" class="btn-secundario" data-destino="dashboard.html">Voltar ao dashboard</button>
+        </section>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

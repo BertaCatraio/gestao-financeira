@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>As minhas metas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-protegida="true">
+    <div class="dashboard">
+        <header class="cabecalho">
+            <div>
+                <h1>As minhas metas</h1>
+                <p>Defina o que quer alcançar e acompanhe o progresso.</p>
+            </div>
+        </header>
+
+        <section class="menu">
+            <h2>Nova meta</h2>
+            <form id="metaForm">
+                <label for="tipoMeta">Tipo de meta</label>
+                <select id="tipoMeta">
+                    <option value="receita">Meta de receita</option>
+                    <option value="poupanca">Meta de poupança</option>
+                    <option value="limite">Limite de despesas</option>
+                    <option value="outro">Outra meta (ex.: comprar algo)</option>
+                </select>
+                <p class="ajuda" id="ajudaMeta"></p>
+
+                <label for="nomeMeta">Nome da meta</label>
+                <input type="text" id="nomeMeta" placeholder="Ex.: Comprar um telemóvel" required>
+
+                <label for="valorMeta">Valor (Kz)</label>
+                <input type="number" id="valorMeta" placeholder="Ex.: 100000" min="1" required>
+
+                <div id="campoPeriodo">
+                    <label for="periodoMeta">Período</label>
+                    <select id="periodoMeta">
+                        <option value="mes">Apenas o mês atual</option>
+                        <option value="sempre">Desde sempre</option>
+                    </select>
+                </div>
+
+                <label for="prazoMeta">Prazo (opcional)</label>
+                <input type="date" id="prazoMeta">
+
+                <button type="submit">Guardar meta</button>
+                <p id="mensagemMeta" class="mensagem" role="status"></p>
+            </form>
+        </section>
+
+        <section class="menu">
+            <h2>Metas definidas</h2>
+            <div id="listaMetas"></div>
+        </section>
+
+        <section class="menu">
+            <button type="button" class="btn-secundario" data-destino="dashboard.html">Voltar ao dashboard</button>
+        </section>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
